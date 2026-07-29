@@ -15,4 +15,4 @@ Clone the repo and take a look around:
 git clone https://github.com/leandromartins413-create/hello-pr.git
 ```
 
-There isn't anything to instal or configure — it's just a README for now.
+There isn't anything to install or configure — it's just a README for now.
